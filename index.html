@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marina Spa — автомойка на Логовой, 17/1 в Алматы</title>
+<meta name="description" content="Автомойка Marina Spa в Жетысуском районе Алматы: улица Логовая, 17/1. Комплексная мойка, химчистка салона, мойка двигателя, полировка кузова. Ежедневно 09:00–21:00. 4,5 в 2ГИС, 88 оценок.">
+<meta name="theme-color" content="#F1F6F3">
+<link rel="canonical" href="https://pro100site.github.io/marina-spa/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marina Spa">
+<meta property="og:title" content="Marina Spa — автомойка на Логовой, 17/1 в Алматы">
+<meta property="og:description" content="Комплексная мойка, химчистка салона, мойка двигателя и полировка кузова. Улица Логовая, 17/1, Алматы. Ежедневно 09:00–21:00.">
+<meta property="og:url" content="https://pro100site.github.io/marina-spa/">
+<meta property="og:image" content="https://pro100site.github.io/marina-spa/img/og-cover.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--bg:#F1F6F3;--bg2:#E2EEE8;--ink:#0C2422;--mute:#5D7370;--teal:#0E8C84;--teal-d:#0A6E68;--brass:#B98A5C;--panel:#FFFFFF;--line:rgba(12,36,34,.13);--disp:"Cormorant Garamond",Georgia,serif;--body:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--disp);font-weight:600;letter-spacing:-.005em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.kick{display:inline-flex;align-items:center;gap:8px;font:600 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal-d)}
+.kick::before{content:"";width:26px;height:1px;background:var(--brass)}
+
+/* ===== шапка ===== */
+.hd{position:sticky;top:0;z-index:900;background:rgba(241,246,243,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:9px 14px}
+.brand{display:flex;align-items:center;gap:10px;flex:1 1 auto;min-width:0;overflow:hidden;text-decoration:none}
+.mono{width:38px;height:38px;border-radius:50%;background:linear-gradient(150deg,var(--teal),var(--teal-d));color:#fff;display:grid;place-items:center;font:600 19px/1 var(--disp);flex:0 0 auto;letter-spacing:0}
+.brand-t{min-width:0}
+.brand b{display:block;font:600 20px/1 var(--disp);letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:none;color:var(--mute);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+@media(min-width:600px){.brand small{display:block;margin-top:3px}}
+@media(min-width:480px) and (max-width:599px){.brand b{font-size:18px}}
+.hd-tel{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;background:var(--ink);color:#F4FBF8;text-decoration:none;font:600 13px/1 var(--body);letter-spacing:.02em}
+.hd-tel svg{display:none}
+@media(min-width:760px){.hd-tel svg{display:block}.hd-tel{padding:0 16px;min-height:42px;font-size:14px}}
+@media(max-width:359px){.hd-tel{padding:0 11px;font-size:12px}}
+
+/* ===== герой ===== */
+.hero{position:relative;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='44' viewBox='0 0 160 44'%3E%3Cpath d='M0 22Q20 6 40 22T80 22T120 22T160 22' fill='none' stroke='%230E8C84' stroke-opacity='.22' stroke-width='1.2'/%3E%3C/svg%3E");background-size:160px 44px;opacity:.7;pointer-events:none}
+.hero-in{position:relative;max-width:1180px;margin:0 auto;display:grid;gap:26px;padding:24px 16px 34px}
+@media(min-width:900px){.hero-in{grid-template-columns:1.04fr .96fr;align-items:center;gap:48px;padding:58px 24px 62px}}
+.hello{min-width:0}
+h1{margin:14px 0 0;font-size:clamp(2.5rem,10.6vw,4.7rem);line-height:1.01;font-weight:600;overflow-wrap:break-word}
+h1 em{font-style:italic;color:var(--teal-d)}
+@media(max-width:400px){h1{font-size:clamp(2.2rem,10vw,3.4rem)}}
+.lead{margin:16px 0 0;color:var(--mute);font-size:16.5px;line-height:1.55;max-width:46ch}
+.rt{margin-top:16px;display:flex;align-items:center;gap:9px;font-size:14px;color:var(--ink)}
+.rt b{font-weight:600}
+.rt span{color:var(--mute)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;max-width:460px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 16px;border-radius:999px;text-decoration:none;font:600 15px/1.1 var(--body);text-align:center;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--teal-d);color:#F2FBFA;box-shadow:0 12px 26px rgba(10,110,104,.28)}
+.btn-primary:hover{background:var(--ink)}
+.btn-ghost{background:rgba(255,255,255,.72);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{background:#fff}
+.hint{margin-top:14px;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mute)}
+.hint svg{flex:none;color:var(--brass)}
+.arch{position:relative;margin:0;border-radius:999px 999px 28px 28px;overflow:hidden;width:100%;max-width:400px;margin-inline:auto;aspect-ratio:3/4;box-shadow:0 34px 64px rgba(12,36,34,.2);background:var(--bg2)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch .badge{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:18px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 22px rgba(12,36,34,.14)}
+.arch .badge b{display:block;font:600 16px/1.1 var(--disp);letter-spacing:.01em}
+.arch .badge span{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-top:2px}
+.arch .badge i{font:600 15px/1 var(--body);font-style:normal;color:var(--teal-d);white-space:nowrap}
+
+/* ===== удобства ===== */
+.strip{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 6px;max-width:1180px;margin:0 auto}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.78);border:1px solid var(--line);font-size:13px;color:var(--ink)}
+.chip svg{color:var(--teal)}
+
+/* ===== секции ===== */
+section{padding:46px 0}
+@media(min-width:900px){section{padding:72px 0}}
+h2{font-size:clamp(1.9rem,7vw,3.1rem);line-height:1.05;margin:10px 0 0}
+.sub{margin:12px 0 0;color:var(--mute);font-size:15.5px;max-width:56ch}
+
+/* меню ухода */
+.menu-hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px}
+.mlist{margin-top:26px;border-top:1px solid var(--line)}
+.mrow{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;padding:17px 0;border-bottom:1px dashed var(--line)}
+.mn{font:600 12px/1 var(--body);letter-spacing:.1em;color:var(--brass);padding-top:4px}
+.mt{min-width:0}
+.mt b{display:block;font:600 21px/1.15 var(--disp);letter-spacing:.005em}
+.mt span{display:block;margin-top:3px;font-size:13.5px;color:var(--mute)}
+.mp{font:600 15px/1.2 var(--body);color:var(--teal-d);white-space:nowrap;text-align:right}
+.note{margin:16px 0 0;font-size:12.5px;line-height:1.5;color:var(--mute);max-width:70ch}
+
+/* ритуал */
+.ritual{background:var(--ink);color:#EAF4F0;position:relative;overflow:hidden}
+.ritual::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='44' viewBox='0 0 160 44'%3E%3Cpath d='M0 22Q20 6 40 22T80 22T120 22T160 22' fill='none' stroke='%2317A6A0' stroke-opacity='.3' stroke-width='1.2'/%3E%3C/svg%3E");opacity:.5;pointer-events:none}
+.ritual .kick{color:#7FD6CE}
+.ritual h2{color:#F4FBF8}
+.ritual .sub{color:#A9C4BE}
+.steps{position:relative;margin-top:30px;display:grid;gap:22px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr);gap:26px}}
+.step{padding-top:18px;border-top:1px solid rgba(234,244,240,.22)}
+.step .n{display:block;font:600 44px/1 var(--disp);color:#7FD6CE;margin-bottom:8px}
+.step h3{font:600 22px/1.2 var(--disp);color:#F4FBF8}
+.step p{margin:7px 0 0;font-size:14px;line-height:1.55;color:#A9C4BE}
+
+/* галерея */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,1fr);gap:16px}}
+.gal figure{margin:0;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--bg2);position:relative}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 11px;border-radius:14px;background:rgba(255,255,255,.88);font-size:12px;line-height:1.3;color:var(--ink);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+
+/* отзывы */
+.revs{display:grid;gap:14px;margin-top:26px}
+@media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr);gap:18px}}
+.rev{margin:0;padding:22px 20px 18px;border-radius:22px;background:var(--panel);border:1px solid var(--line);box-shadow:0 14px 30px rgba(12,36,34,.05)}
+.rev p{margin:0;font:500 20px/1.4 var(--disp);letter-spacing:.005em;color:var(--ink)}
+.rev .who{margin-top:14px}
+.rev cite{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-style:normal}
+
+/* как доехать */
+.way{display:grid;gap:22px}
+@media(min-width:900px){.way{grid-template-columns:1fr 1.05fr;gap:34px;align-items:start}}
+.info{display:grid;gap:12px}
+.icard{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.icard .ico{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(14,140,132,.1);color:var(--teal-d)}
+.icard b{display:block;font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.icard span{display:block;font-size:15.5px;line-height:1.45;word-break:break-word}
+.icard a{text-decoration:none}
+.icard a:hover{text-decoration:underline}
+.mapbox{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#DFEDE7;min-height:300px}
+#map{position:absolute;inset:0}
+.mapbtn{position:absolute;left:14px;bottom:14px;z-index:500;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);text-decoration:none;font:600 13px/1 var(--body);box-shadow:0 8px 20px rgba(12,36,34,.18)}
+.mapbtn svg{color:var(--teal-d)}
+
+/* финальный cta */
+.fin{background:linear-gradient(160deg,var(--teal-d),#0B3A37);color:#F1FAF8;border-radius:0;position:relative;overflow:hidden}
+.fin::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='44' viewBox='0 0 160 44'%3E%3Cpath d='M0 22Q20 6 40 22T80 22T120 22T160 22' fill='none' stroke='%23ffffff' stroke-opacity='.14' stroke-width='1.2'/%3E%3C/svg%3E");pointer-events:none}
+.fin .in{position:relative;max-width:1180px;margin:0 auto;padding:0 16px;display:grid;gap:20px}
+@media(min-width:860px){.fin .in{grid-template-columns:1.2fr .8fr;align-items:center}}
+.fin h2{color:#fff;margin-top:0}
+.fin p{margin:10px 0 0;color:#C7E6E1;font-size:15.5px;max-width:52ch}
+.fin .cta{margin-top:0;max-width:none}
+.fin .btn-primary{background:#fff;color:var(--ink);box-shadow:0 14px 28px rgba(0,0,0,.18)}
+.fin .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32)}
+
+/* подвал */
+body>footer{padding:26px 0 96px;background:#081A19;color:#A9C4BE;font-size:13px}
+body>footer .in{max-width:1180px;margin:0 auto;padding:0 16px;display:grid;gap:10px}
+body>footer b{color:#EAF4F0;font-weight:600}
+body>footer a{color:#7FD6CE;text-decoration:underline;text-underline-offset:3px}
+body>footer .made{display:inline-flex;align-items:center;min-height:44px}
+
+/* липкая панель */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:950;display:none;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(241,246,243,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(120%);transition:transform .25s ease}
+.bar.on{transform:none}
+.bar .btn{min-height:50px;padding:0 10px;font-size:14.5px}
+@media(max-width:859px){.bar{display:grid}}
+
+/* reveal */
+.rv{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* правки после add_lang: язык-переключатель на светлой шапке */
+.hd .lng-wrap{padding:0 2px}
+.hd .lng{background:rgba(12,36,34,.07);box-shadow:none;border:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hd .lng button{color:var(--ink);opacity:.72}
+.hd .lng button.on{background:var(--ink);color:#F4FBF8;opacity:1}
+@media(max-width:520px){.hd .lng button{padding:3px 5px}.hd .lng b{display:none}}
+@media(max-width:479px){.hd-in{padding:8px 10px;gap:6px}.mono{width:32px;height:32px;font-size:16px}.brand{gap:8px}.brand b{font-size:17px;letter-spacing:.01em}.hd-tel{padding:0 10px;font-size:12px;min-height:38px}.lng-wrap{padding:0}}
+@media(max-width:379px){.hd-tel{width:40px;padding:0;justify-content:center}.hd-tel span{display:none}.hd-tel svg{display:block}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoWash","name":"Marina Spa","description":"Автомойка в Жетысуском районе Алматы: комплексная мойка, химчистка салона, мойка двигателя, полировка кузова. Ежедневно 09:00–21:00.","url":"https://pro100site.github.io/marina-spa/","image":"https://pro100site.github.io/marina-spa/img/og-cover.jpg","telephone":"+77085494803","openingHours":"Mo-Su 09:00-21:00","paymentAccepted":"Наличные, банковская карта, QR","sameAs":["https://instagram.com/marina_spa_automoyka","https://2gis.kz/almaty/firm/70000001031698007"],"address":{"@type":"PostalAddress","streetAddress":"Улица Логовая, 17/1","addressLocality":"Алматы","addressRegion":"Жетысуский район","postalCode":"050011","addressCountry":"KZ"},"geo":{"@type":"GeoCoordinates","latitude":43.345806,"longitude":76.930397},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","ratingCount":"88"}}
+</script>
+<script>document.documentElement.classList.add("js");</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+</head>
+<body>
+
+<header class="hd">
+  <div class="hd-in">
+    <a class="brand" href="#top" aria-label="Marina Spa — на главную">
+      <span class="mono" aria-hidden="true">M</span>
+      <span class="brand-t">
+        <b>Marina Spa</b>
+        <small>автомойка и химчистка</small>
+      </span>
+    </a>
+    <a class="hd-tel" href="tel:+77085494803" aria-label="Позвонить в Marina Spa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>+7 708 549 48 03</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-in">
+    <div class="hello">
+      <span class="kick">Жетысуский район · Логовая, 17/1</span>
+      <h1>Чистая машина —<br><em>снаружи и внутри</em></h1>
+      <p class="lead">Комплексная мойка, химчистка салона и полировка кузова. Рядом с ж/д станцией Бурундайская — каждый день с 09:00 до 21:00.</p>
+      <div class="rt"><svg width="16" height="16" viewBox="0 0 24 24" fill="#B98A5C" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg><b>4,5 в 2ГИС</b><span>· 88 оценок · 38 отзывов</span></div>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/77085494803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.5-.8-2.2-1.6-.5-.6-.9-1.2-1.2-1.9-.1-.2 0-.4.1-.5l.4-.5c.2-.2.2-.4.3-.6.1-.2 0-.4-.1-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a>
+        <a class="btn btn-ghost" href="tel:+77085494803" aria-label="Позвонить в Marina Spa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Позвонить</span></a>
+      </div>
+      <p class="hint"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Возможна запись — подскажем удобное время</span></p>
+    </div>
+    <figure class="arch">
+      <img src="img/hero.jpg" width="900" height="1200" alt="Чистый автомобиль после мойки Marina Spa">
+      <figcaption class="badge">
+        <span><b>Ежедневно</b><span>09:00 — 21:00</span></span>
+        <i>Логовая, 17/1</i>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="strip" aria-label="Удобства">
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>До 3 машин одновременно</span>
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Зал ожидания</span>
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Wi-Fi для клиентов</span>
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Кофе и чай с собой</span>
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Оплата картой и QR</span>
+    <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>1 этаж</span>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="menu-hd rv">
+      <div>
+        <span class="kick">услуги</span>
+        <h2>Меню ухода</h2>
+      </div>
+      <p class="sub">Пять услуг из карточки 2ГИС. Салон и кузов можно взять в один заезд — мойка принимает до трёх машин одновременно.</p>
+    </div>
+    <div class="mlist rv">
+      <div class="mrow"><span class="mn">01</span><div class="mt"><b>Комплексная мойка</b><span>кузов и салон за один заезд</span></div><span class="mp">от 6 000 ₸</span></div>
+      <div class="mrow"><span class="mn">02</span><div class="mt"><b>Химчистка салона</b><span>глубокая чистка салона и текстиля</span></div><span class="mp">по телефону</span></div>
+      <div class="mrow"><span class="mn">03</span><div class="mt"><b>Мойка двигателя</b><span>подкапотное пространство</span></div><span class="mp">по телефону</span></div>
+      <div class="mrow"><span class="mn">04</span><div class="mt"><b>Полировка кузова</b><span>блеск лакокрасочного покрытия</span></div><span class="mp">по телефону</span></div>
+      <div class="mrow"><span class="mn">05</span><div class="mt"><b>Чистка ковров</b><span>ковры и текстильные элементы</span></div><span class="mp">по телефону</span></div>
+    </div>
+    <p class="note rv">«От 6 000 ₸» — цена комплексной мойки по данным карточки 2ГИС на 22.12.2026. Стоимость остальных услуг зависит от состояния автомобиля — уточняется по телефону.</p>
+  </div>
+</section>
+
+<section class="ritual" id="how">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick">как проходит визит</span>
+      <h2>Четыре шага —<br>и машина как из салона</h2>
+      <p class="sub">Запись по телефону или в WhatsApp, ожидание — с кофе и Wi-Fi.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="n">01</span><h3>Записаться</h3><p>Позвоните или напишите в WhatsApp — вас запишут на удобное время.</p></div>
+      <div class="step rv"><span class="n">02</span><h3>Заехать</h3><p>Мойка принимает до трёх машин одновременно — ждать смены не нужно.</p></div>
+      <div class="step rv"><span class="n">03</span><h3>Подождать</h3><p>Зал ожидания, Wi-Fi для клиентов, кофе или чай с собой.</p></div>
+      <div class="step rv"><span class="n">04</span><h3>Забрать</h3><p>Оплата наличными, через банк или по QR-коду — и дальше по делам.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="look">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick">внутри и снаружи</span>
+      <h2>Так выглядит уход</h2>
+    </div>
+    <div class="gal">
+      <figure class="rv"><img src="img/wash.jpg" width="1080" height="810" alt="Бокс автомойки Marina Spa"><figcaption>Бокс мойки</figcaption></figure>
+      <figure class="rv"><img src="img/interior.jpg" width="1080" height="810" alt="Салон автомобиля после химчистки"><figcaption>Салон после химчистки</figcaption></figure>
+      <figure class="rv"><img src="img/lounge.jpg" width="1080" height="810" alt="Зал ожидания Marina Spa"><figcaption>Зал ожидания</figcaption></figure>
+      <figure class="rv"><img src="img/wheel.jpg" width="1080" height="810" alt="Чистые диски автомобиля"><figcaption>Колёса и диски</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick">отзывы</span>
+      <h2>Что говорят гости</h2>
+      <p class="sub">Рейтинг 4,5 из 5 по 88 оценкам в 2ГИС. Все отзывы и фото — в карточке.</p>
+    </div>
+    <div class="revs">
+      <blockquote class="rev rv"><p>«Помыли машину очень качественно: после поездки с детьми салон привели в порядок — чисто, аккуратно и без нареканий».</p><footer class="who"><cite>Гость, 2ГИС</cite></footer></blockquote>
+      <blockquote class="rev rv"><p>«Вежливый администратор, всё рассказала и предложила варианты. Машина сияет и приятно пахнет — приеду ещё».</p><footer class="who"><cite>Гость, 2ГИС</cite></footer></blockquote>
+      <blockquote class="rev rv"><p>«Хорошая мойка: быстро, качественно и по разумной цене. Рекомендую всем знакомым».</p><footer class="who"><cite>Гость, 2ГИС</cite></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick">адрес и контакты</span>
+      <h2>Как доехать</h2>
+    </div>
+    <div class="way">
+      <div class="info rv">
+        <div class="icard"><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>Адрес</b><span>Улица Логовая, 17/1, 1 этаж<br>Жетысуский район, Алматы</span></div></div>
+        <div class="icard"><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><b>Телефон</b><span><a href="tel:+77085494803" aria-label="Позвонить в Marina Spa">+7 708 549 48 03</a><br><a href="https://wa.me/77085494803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://instagram.com/marina_spa_automoyka" target="_blank" rel="noopener">Instagram</a></span></div></div>
+        <div class="icard"><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>График</b><span>Ежедневно 09:00 — 21:00<br>без выходных</span></div></div>
+        <div class="icard"><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>Ориентир</b><span>Ж/д станция Бурундайская — 300 м</span></div></div>
+      </div>
+      <div class="mapbox rv">
+        <div id="map"></div>
+        <a class="mapbtn" href="https://2gis.kz/almaty/firm/70000001031698007" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Открыть в 2ГИС</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fin">
+  <div class="in">
+    <div class="rv">
+      <h2>Приезжайте — работаем до 21:00</h2>
+      <p>Marina Spa, улица Логовая, 17/1. Позвоните или напишите в WhatsApp — подскажем, когда удобнее подъехать.</p>
+    </div>
+    <div class="cta rv">
+      <a class="btn btn-primary" href="https://wa.me/77085494803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.5-.8-2.2-1.6-.5-.6-.9-1.2-1.2-1.9-.1-.2 0-.4.1-.5l.4-.5c.2-.2.2-.4.3-.6.1-.2 0-.4-.1-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a>
+      <a class="btn btn-ghost" href="tel:+77085494803" aria-label="Позвонить в Marina Spa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Позвонить</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span><b>Marina Spa</b> · улица Логовая, 17/1 · Алматы · +7 708 549 48 03</span>
+    <span>Ежедневно 09:00–21:00 · <a href="https://2gis.kz/almaty/firm/70000001031698007" target="_blank" rel="noopener">2ГИС</a> · <a href="https://instagram.com/marina_spa_automoyka" target="_blank" rel="noopener">Instagram</a></span>
+    <span><a class="made" href="https://fntai.org" target="_blank" rel="noopener">Сайт сделан бесплатно · FNT AI</a></span>
+  </div>
+</footer>
+
+<div class="bar sticky" id="bar">
+  <a class="btn btn-primary" href="tel:+77085494803" aria-label="Позвонить в Marina Spa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Позвонить</span></a>
+  <a class="btn btn-ghost" href="https://wa.me/77085494803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.5-.8-2.2-1.6-.5-.6-.9-1.2-1.2-1.9-.1-.2 0-.4.1-.5l.4-.5c.2-.2.2-.4.3-.6.1-.2 0-.4-.1-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+</div>
+
+<script>
+(function(){
+  var bar = document.getElementById("bar");
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (bar) bar.classList.toggle("on", y > window.innerHeight * 0.7);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  var rv = document.querySelectorAll(".rv");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {rootMargin:"-8% 0px -8% 0px"});
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add("in"); });
+  }
+  setTimeout(function(){ rv.forEach(function(el){ el.classList.add("in"); }); }, 1400);
+  var mapEl = document.getElementById("map");
+  function initMap(){
+    if (!mapEl || mapEl.dataset.done || !window.L) return;
+    mapEl.dataset.done = "1";
+    var m = L.map(mapEl, {scrollWheelZoom:false}).setView([43.345806, 76.930397], 16);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:19, attribution:"© OpenStreetMap"}).addTo(m);
+    L.marker([43.345806, 76.930397]).addTo(m).bindPopup("Marina Spa<br>улица Логовая, 17/1");
+    setTimeout(function(){ m.invalidateSize(); }, 400);
+  }
+  if (mapEl) {
+    if ("IntersectionObserver" in window) {
+      var mo = new IntersectionObserver(function(es){ if (es[0].isIntersecting) { initMap(); mo.disconnect(); } }, {rootMargin:"200px"});
+      mo.observe(mapEl);
+    } else { initMap(); }
+    window.addEventListener("load", function(){ setTimeout(initMap, 1200); });
+  }
+})();
+</script>
+<style>
+.lng-wrap{display:flex;justify-content:center;flex:1 1 auto;min-width:0;padding:0 8px}
+.lng{display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:4px;
+  background:rgba(10,14,20,.55);border-radius:999px;backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.lng button{display:flex;align-items:center;gap:5px;border:0;cursor:pointer;padding:4px 8px;
+  border-radius:999px;background:transparent;color:#fff;font:600 11px/1 system-ui,sans-serif;
+  letter-spacing:.04em;opacity:.75;transition:background .15s,opacity .15s}
+.lng button.on{background:#fff;color:#0B1220;opacity:1}
+.lng svg{width:16px;height:11px;border-radius:2px;display:block}
+@media(max-width:520px){.lng button{padding:3px 6px;font-size:10px}.lng b{display:none}.lng-wrap{padding:0 4px}}
+</style>
+<script>
+(function(){
+  var DICT = {"Marina Spa — автомойка на Логовой, 17/1 в Алматы": "Marina Spa — Логовая көшесі, 17/1, Алматыдағы көлік жуу", "автомойка и химчистка": "көлік жуу және химиялық тазалау", "Жетысуский район · Логовая, 17/1": "Жетісу ауданы · Логовая, 17/1", "Чистая машина —": "Таза көлік —", "снаружи и внутри": "сырты да, іші де", "Комплексная мойка, химчистка салона и полировка кузова. Рядом с ж/д станцией Бурундайская — каждый день с 09:00 до 21:00.": "Кешенді жуу, салонды химиялық тазалау және кузовты жылтырату. Бурундайская теміржол стансасының жанында — күн сайын 09:00-ден 21:00-ге дейін.", "4,5 в 2ГИС": "2ГИС-те 4,5", "· 88 оценок · 38 отзывов": "· 88 баға · 38 пікір", "Написать в WhatsApp": "WhatsApp-қа жазу", "Позвонить": "Қоңырау шалу", "Возможна запись — подскажем удобное время": "Алдын ала жазылуға болады — қолайлы уақытты айтамыз", "Ежедневно": "Күн сайын", "Логовая, 17/1": "Логовая, 17/1", "До 3 машин одновременно": "Бір уақытта 3 көлікке дейін", "Зал ожидания": "Күту залы", "Wi-Fi для клиентов": "Клиенттерге Wi-Fi", "Кофе и чай с собой": "Кофе және шай өзіңізбен", "Оплата картой и QR": "Картамен және QR-мен төлеу", "1 этаж": "1 қабат", "услуги": "қызметтер", "Меню ухода": "Күтім мәзірі", "Пять услуг из карточки 2ГИС. Салон и кузов можно взять в один заезд — мойка принимает до трёх машин одновременно.": "2ГИС карточкасындағы бес қызмет. Салон мен кузовты бір келуде алуға болады — көлік жуу бір уақытта үш көлікке дейін қабылдайды.", "Комплексная мойка": "Кешенді жуу", "кузов и салон за один заезд": "кузов пен салон бір келуде", "от 6 000 ₸": "6 000 ₸-ден", "Химчистка салона": "Салонды химиялық тазалау", "глубокая чистка салона и текстиля": "салон мен тоқыманы терең тазалау", "по телефону": "телефонмен", "Мойка двигателя": "Қозғалтқышты жуу", "подкапотное пространство": "капот астындағы кеңістік", "Полировка кузова": "Кузовты жылтырату", "блеск лакокрасочного покрытия": "лак-бояу жабынының жылтыры", "Чистка ковров": "Кілемдерді тазалау", "ковры и текстильные элементы": "кілемдер мен тоқыма элементтер", "«От 6 000 ₸» — цена комплексной мойки по данным карточки 2ГИС на 22.12.2026. Стоимость остальных услуг зависит от состояния автомобиля — уточняется по телефону.": "«6 000 ₸-ден» — 2ГИС карточкасының 22.12.2026 деректері бойынша кешенді жуу бағасы. Қалған қызметтердің құны көлік жағдайына байланысты — телефонмен нақтыланады.", "как проходит визит": "келу қалай өтеді", "Четыре шага —": "Төрт қадам —", "и машина как из салона": "сосын көлік салоннан жаңа шыққандай", "Запись по телефону или в WhatsApp, ожидание — с кофе и Wi-Fi.": "Телефонмен немесе WhatsApp арқылы жазылу, күту — кофе мен Wi-Fi-мен.", "Записаться": "Жазылу", "Позвоните или напишите в WhatsApp — вас запишут на удобное время.": "Қоңырау шалыңыз немесе WhatsApp-қа жазыңыз — сізді қолайлы уақытқа жазады.", "Заехать": "Келу", "Мойка принимает до трёх машин одновременно — ждать смены не нужно.": "Көлік жуу бір уақытта үш көлікке дейін қабылдайды — кезекті ұзақ күтудің қажеті жоқ.", "Подождать": "Күту", "Зал ожидания, Wi-Fi для клиентов, кофе или чай с собой.": "Күту залы, клиенттерге Wi-Fi, кофе немесе шай өзіңізбен.", "Забрать": "Алып кету", "Оплата наличными, через банк или по QR-коду — и дальше по делам.": "Төлем қолма-қол, банк арқылы немесе QR-кодпен — сосын өз жұмысыңызға.", "внутри и снаружи": "іші мен сырты", "Так выглядит уход": "Күтім осылай көрінеді", "Бокс мойки": "Жуу боксы", "Салон после химчистки": "Химиялық тазалаудан кейінгі салон", "Колёса и диски": "Дөңгелектер мен дискілер", "отзывы": "пікірлер", "Что говорят гости": "Қонақтар не дейді", "Рейтинг 4,5 из 5 по 88 оценкам в 2ГИС. Все отзывы и фото — в карточке.": "2ГИС-те 88 баға бойынша 5 балдан 4,5. Барлық пікір мен фото карточкада.", "«Помыли машину очень качественно: после поездки с детьми салон привели в порядок — чисто, аккуратно и без нареканий».": "«Көлікті өте сапалы жуды: балалармен сапардан кейін салонды ретке келтірді — таза, ұқыпты және ешқандай ескертусіз».", "Гость, 2ГИС": "Қонақ, 2ГИС", "«Вежливый администратор, всё рассказала и предложила варианты. Машина сияет и приятно пахнет — приеду ещё».": "«Сыпайы әкімші бәрін айтып, нұсқаларды ұсынды. Көлік жарқырап тұр, иісі де жағымды — тағы келемін».", "«Хорошая мойка: быстро, качественно и по разумной цене. Рекомендую всем знакомым».": "«Жақсы көлік жуу: жылдам, сапалы және қолайлы бағамен. Барлық таныстарыма ұсынамын».", "адрес и контакты": "мекенжай және байланыс", "Как доехать": "Қалай жетуге болады", "Адрес": "Мекенжай", "Улица Логовая, 17/1, 1 этаж": "Логовая көшесі, 17/1, 1 қабат", "Жетысуский район, Алматы": "Жетісу ауданы, Алматы", "Телефон": "Телефон", "График": "Жұмыс кестесі", "Ежедневно 09:00 — 21:00": "Күн сайын 09:00 — 21:00", "без выходных": "демалыссыз", "Ориентир": "Бағдар", "Ж/д станция Бурундайская — 300 м": "Бурундайская теміржол стансасы — 300 м", "Открыть в 2ГИС": "2ГИС-те ашу", "Приезжайте — работаем до 21:00": "Келіңіз — 21:00-ге дейін жұмыс істейміз", "Marina Spa, улица Логовая, 17/1. Позвоните или напишите в WhatsApp — подскажем, когда удобнее подъехать.": "Marina Spa, Логовая көшесі, 17/1. Қоңырау шалыңыз немесе WhatsApp-қа жазыңыз — қашан келген қолайлы екенін айтамыз.", "· улица Логовая, 17/1 · Алматы · +7 708 549 48 03": "· Логовая көшесі, 17/1 · Алматы · +7 708 549 48 03", "Ежедневно 09:00–21:00 ·": "Күн сайын 09:00–21:00 ·", "2ГИС": "2ГИС", "Сайт сделан бесплатно · FNT AI": "Сайт тегін жасалды · FNT AI", "Чистый автомобиль после мойки Marina Spa": "Marina Spa жууынан кейінгі таза автомобиль", "Бокс автомойки Marina Spa": "Marina Spa көлік жуу боксы", "Салон автомобиля после химчистки": "Химиялық тазалаудан кейінгі автомобиль салоны", "Зал ожидания Marina Spa": "Marina Spa күту залы", "Чистые диски автомобиля": "Автомобильдің таза дискілері", "Marina Spa — на главную": "Marina Spa — басты бетке", "Позвонить в Marina Spa": "Marina Spa-ға қоңырау шалу", "Удобства": "Қолайлықтар"};
+  var DEFAULT = 'kk';
+  var KEY = 'prosite_lang';
+  var root = document.documentElement;
+  var TITLE0 = document.title;
+
+  function walk(node, cb){
+    if (node.nodeType === 3) { cb(node); return; }
+    if (node.nodeType !== 1) return;
+    if (node.tagName === 'SCRIPT' || node.tagName === 'STYLE' || node.tagName === 'TEXTAREA') return;
+    if (node.classList && node.classList.contains('lng')) return;
+    for (var i = 0; i < node.childNodes.length; i++) walk(node.childNodes[i], cb);
+  }
+  function swapAttr(el, name){
+    var v = el.getAttribute(name);
+    if (!v) return;
+    if (el.getAttribute('data-orig-' + name) === null) el.setAttribute('data-orig-' + name, v);
+    var key = v.trim();
+    if (DICT[key]) el.setAttribute(name, v.replace(key, DICT[key]));
+    else {
+      var orig = el.getAttribute('data-orig-' + name);
+      if (orig) el.setAttribute(name, orig);
+    }
+  }
+  function translate(){
+    walk(document.body, function (t) {
+      var v = t.nodeValue;
+      if (!v || !v.trim()) return;
+      if (t.__ru === undefined) t.__ru = v;
+      var key = v.trim();
+      if (DICT[key]) {
+        var pre = v.slice(0, v.indexOf(key));
+        var post = v.slice(v.indexOf(key) + key.length);
+        t.nodeValue = pre + DICT[key] + post;
+      } else {
+        t.nodeValue = t.__ru;
+      }
+    });
+    ['alt','aria-label','title','placeholder'].forEach(function (a) {
+      document.querySelectorAll('[' + a + ']').forEach(function (el) { swapAttr(el, a); });
+    });
+    document.title = DICT[document.title.trim()] || TITLE0;
+  }
+  function setLang(lang){
+    var kk = lang === 'kk';
+    if (kk) translate();
+    else walk(document.body, function (t) { if (t.__ru !== undefined) t.nodeValue = t.__ru; });
+    if (!kk) {
+      document.title = TITLE0;
+      ['alt','aria-label','title','placeholder'].forEach(function (a) {
+        document.querySelectorAll('[' + a + ']').forEach(function (el) {
+          var o = el.getAttribute('data-orig-' + a);
+          if (o) el.setAttribute(a, o);
+        });
+      });
+    }
+    root.setAttribute('lang', kk ? 'kk' : 'ru');
+    document.querySelectorAll('.lng button').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  var sw = document.createElement('div');
+  sw.className = 'lng';
+  sw.setAttribute('role', 'group');
+  sw.setAttribute('aria-label', 'Тіл / Язык');
+  sw.innerHTML = '<button type="button" data-lang="kk">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"11\" fill=\"#00AFCA\"/><circle cx=\"8\" cy=\"5.5\" r=\"2.2\" fill=\"#FEC50C\"/><circle cx=\"8\" cy=\"5.5\" r=\"1\" fill=\"#00AFCA\"/><path d=\"M2.4 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/><path d=\"M10 5.5c1.2-1.1 2.4-1.1 3.6 0-1.2 1.1-2.4 1.1-3.6 0z\" fill=\"#FEC50C\"/></svg>" + '<b>KZ</b></button>' +
+                 '<button type="button" data-lang="ru">' + "<svg viewBox=\"0 0 16 11\" width=\"16\" height=\"11\" aria-hidden=\"true\"><rect width=\"16\" height=\"3.67\" fill=\"#fff\"/><rect y=\"3.67\" width=\"16\" height=\"3.67\" fill=\"#0039A6\"/><rect y=\"7.34\" width=\"16\" height=\"3.66\" fill=\"#D52B1E\"/></svg>" + '<b>RU</b></button>';
+  var bar = document.createElement('div');
+  bar.className = 'lng-wrap';
+  bar.appendChild(sw);
+  var hdBox = document.querySelector('header .hd-in') || document.querySelector('header .wrap') || document.querySelector('header');
+  if (hdBox) {
+    var tel = hdBox.querySelector('a[href^="tel:"], .hd-tel, .tel');
+    if (tel && tel.parentNode === hdBox) hdBox.insertBefore(bar, tel);
+    else hdBox.appendChild(bar);
+  } else {
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+  sw.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    setLang(b.getAttribute('data-lang'));
+  });
+
+  var lang = DEFAULT;
+  try { lang = localStorage.getItem(KEY) || DEFAULT; } catch (e) {}
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
